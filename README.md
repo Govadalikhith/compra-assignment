@@ -1,5 +1,9 @@
 # Layout Agent – AI-Powered Design Assistant
 
+🚀 **Live Frontend URL:** [https://layout-agent-frontend.onrender.com/](https://layout-agent-frontend.onrender.com/)  
+🤖 **Live Backend API:** [https://layout-agent-backend-kqoi.onrender.com](https://layout-agent-backend-kqoi.onrender.com)  
+📂 **GitHub Repository:** [https://github.com/Govadalikhith/compra-assignment](https://github.com/Govadalikhith/compra-assignment)
+
 A full-stack application that lets you modify design layout JSON using natural language. Chat with a GPT-4o agent and watch your wireframe update in real time.
 
 ---
